@@ -1,0 +1,100 @@
+*{
+    margin: 5px;;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body{
+    background-color: aliceblue;
+}
+.navbar{
+    font-size: 20px;
+    display: flex;
+}
+.youtube{
+    display: inline-block;
+    color: red;
+    margin-left:20px;
+}
+.searchbar{
+    display: inline-block;
+    width: 400px;
+    margin-left: 500px;
+}
+.create{
+    display: inline-block;
+    border: 2px solid black;
+    width: 55px;
+    border-radius: 10px;
+    margin-left: 300px;
+    text-align: center;
+    font-size: 17px;
+    height: 25px;
+}
+.profile{
+    display: inline-block;
+    border: 2px solid rgb(249, 5, 5);
+    width: 55px;
+    border-radius: 10px;
+    margin-left: 20px;
+    text-align: center;
+    font-size: 17px;
+    height: 25px;
+}
+.line{
+position:fixed;
+margin-left:200px ;
+}
+.box1{
+    display: inline-block;
+    height: 40px;
+    width: 80px;
+    border: 2px solid black;
+    border-radius: 20px;
+    text-align: center;
+    padding:10px;
+}
+.navbarleft{
+      width:180px;
+      height:100%;
+      position:fixed;
+      padding-top:20px;
+      background-color: rgb(233, 233, 232);
+}
+.box{
+    border-radius: 10px;
+    border: 2px solid black;
+    text-align: center;
+    width:150px ;
+    height:25px;
+    margin-top: 20px;
+}
+
+.main{
+      margin-left:200px;
+      padding:20px;
+      margin-top: 60px;
+    }
+
+    .videos{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      width:275px;
+    }
+
+    .card img{
+      width:100%;
+      border-radius:10px;
+    }
+
+    .title{
+      margin-top:10px;
+      font-size:18px;
+    }
+
+    .channel{
+      color:gray;
+    }
